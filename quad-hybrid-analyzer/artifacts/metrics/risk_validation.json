@@ -1,0 +1,47 @@
+{
+  "legacy_text": {
+    "spearman": 0.5,
+    "spearman_ci": [
+      0.21,
+      0.72
+    ],
+    "level_agreement": 0.34,
+    "weighted_kappa": 0.2,
+    "high_recall": "1/15",
+    "levels_low_med_high": [
+      13,
+      16,
+      3
+    ]
+  },
+  "legacy_cfg": {
+    "spearman": 0.37,
+    "spearman_ci": [
+      0.05,
+      0.63
+    ],
+    "level_agreement": 0.53,
+    "weighted_kappa": 0.24,
+    "high_recall": "4/15",
+    "levels_low_med_high": [
+      27,
+      0,
+      5
+    ]
+  },
+  "v2": {
+    "spearman": 0.82,
+    "spearman_ci": [
+      0.65,
+      0.91
+    ],
+    "level_agreement": 0.84,
+    "weighted_kappa": 0.85,
+    "high_recall": "12/15",
+    "levels_low_med_high": [
+      13,
+      6,
+      13
+    ]
+  }
+}

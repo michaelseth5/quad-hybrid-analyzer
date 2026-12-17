@@ -1,0 +1,33 @@
+item_id,category,contract_type,advisor,v2_reasons,legacy_text_score,legacy_cfg_score,v2_score,legacy_text_level,legacy_cfg_level,v2_level
+R01,Cap On Liability,services,4,Cap On Liability present (base 15) | +45: short limitation period for bringing claims (180 days),55,0,60,Medium,Low,High
+R02,Non-Compete,non_compete,5,Non-Compete present (base 45) | +20: worldwide scope | +10: long duration (2 years),55,75,75,Medium,High,High
+R03,Audit Rights,ip_license,2,Audit Rights present (base 15),20,0,15,Low,Low,Low
+R04,Change Of Control,franchise,2,Change Of Control present (base 35) | -10: change of control only requires consent or a transfer fee,50,0,25,Medium,Low,Low
+R05,Ip Ownership Assignment,ip_license,2,Ip Ownership Assignment present (base 35) | -25: IP assignment is routine inside an IP / license agreement,50,20,10,Medium,Low,Low
+R06,Governing Law,services,2,Governing Law present (base 10),10,0,10,Low,Low,Low
+R07,Renewal Term,collaboration,4,Renewal Term present (base 25) | +35: long automatic renewal term (5 years),25,0,60,Low,Low,High
+R08,Notice Period To Terminate Renewal,collaboration,4,Notice Period To Terminate Renewal present (base 25),25,0,25,Low,Low,Low
+R09,Renewal Term,collaboration,1,"Renewal Term present (base 25) | -15: renewal is optional / negotiated, not automatic",25,0,10,Low,Low,Low
+R10,Notice Period To Terminate Renewal,services,4,Notice Period To Terminate Renewal present (base 25) | +35: long opt-out notice window (180 days) that is easy to miss,25,0,60,Low,Low,High
+R11,Termination For Convenience,supply_distribution,3,Termination For Convenience present (base 30) | +30: one-sided right to terminate for convenience | +20: short exit notice (28 days),70,15,80,High,Low,High
+R12,Change Of Control,supply_distribution,4,Change Of Control present (base 35) | +25: change of control can trigger termination,50,0,60,Medium,Low,High
+R13,Ip Ownership Assignment,services,5,no Ip Ownership Assignment clause found in a services agreement,55,0,70,Medium,Low,High
+R14,Audit Rights,supply_distribution,1,Audit Rights present (base 15),20,0,15,Low,Low,Low
+R15,Change Of Control,services,5,Change Of Control present (base 35) | +25: change of control can trigger termination,50,0,60,Medium,Low,High
+R16,Ip Ownership Assignment,services,3,Ip Ownership Assignment present (base 35),50,20,35,Medium,Low,Medium
+R17,Ip Ownership Assignment,trademark_license,2,Ip Ownership Assignment absent; not expected for this agreement type,55,0,0,Medium,Low,Low
+R18,Governing Law,collaboration,1,Governing Law present (base 10),10,0,10,Low,Low,Low
+R19,Non-Compete,supply_distribution,4,Non-Compete present (base 45) | +20: worldwide scope,55,75,65,Medium,High,High
+R20,Cap On Liability,ip_license,5,no Cap On Liability clause found in a ip license agreement,55,25,60,Medium,Low,High
+R21,Non-Compete,franchise,4,Non-Compete present (base 45),55,75,45,Medium,High,Medium
+R22,Cap On Liability,services,5,no Cap On Liability clause found in a services agreement,55,25,60,Medium,Low,High
+R23,Cap On Liability,ip_license,3,Cap On Liability present (base 15) | +25: liability cap with no stated amount,55,0,40,Medium,Low,Medium
+R24,Renewal Term,collaboration,2,"Renewal Term present (base 25) | -15: renewal is optional / negotiated, not automatic",25,0,10,Low,Low,Low
+R25,Governing Law,ip_license,1,Governing Law present (base 10),10,0,10,Low,Low,Low
+R26,Uncapped Liability,collaboration,4,Uncapped Liability present (base 75),90,85,75,High,High,High
+R27,Audit Rights,ip_license,1,Audit Rights present (base 15),20,0,15,Low,Low,Low
+R28,Cap On Liability,other,2,Cap On Liability present (base 15) | +25: liability cap with no stated amount,55,0,40,Medium,Low,Medium
+R29,Termination For Convenience,collaboration,4,Termination For Convenience present (base 30) | +20: short exit notice (30 days),25,15,50,Low,Low,Medium
+R30,Uncapped Liability,collaboration,3,"Uncapped Liability present (base 75) | -25: uncapped exposure limited to serious-breach carve-outs (fraud, gross negligence, confidentiality)",90,85,50,High,High,Medium
+R31,Termination For Convenience,supply_distribution,4,Termination For Convenience present (base 30) | +25: termination at any time with no minimum notice,25,15,55,Low,Low,High
+R32,Ip Ownership Assignment,ip_license,1,Ip Ownership Assignment present (base 35) | -25: IP assignment is routine inside an IP / license agreement,50,20,10,Medium,Low,Low

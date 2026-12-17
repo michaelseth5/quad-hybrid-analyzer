@@ -1,0 +1,10 @@
+{
+  "approach": "rules_or_specialist",
+  "thresholds": {
+    "Most Favored Nation": 0.09,
+    "Price Restrictions": 0.175,
+    "Third Party Beneficiary": 0.95,
+    "Unlimited/All-You-Can-Eat-License": 0.95
+  },
+  "selected_by": "mean OOF average precision, grouped 5-fold CV on train+validation"
+}

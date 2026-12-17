@@ -1,0 +1,56 @@
+{
+  "contracts": 51,
+  "risk_levels": {
+    "High": 40,
+    "Medium": 10,
+    "Low": 1
+  },
+  "contract_types": {
+    "collaboration": 13,
+    "services": 10,
+    "supply_distribution": 8,
+    "ip_license": 6,
+    "other": 4,
+    "trademark_license": 3,
+    "franchise": 3,
+    "sponsorship": 3,
+    "non_compete": 1
+  },
+  "mean_gold_clause_recall_present_or_possible": 0.907,
+  "most_common_medium_high_drivers": [
+    [
+      "Cap On Liability",
+      38
+    ],
+    [
+      "Ip Ownership Assignment",
+      22
+    ],
+    [
+      "Uncapped Liability",
+      19
+    ],
+    [
+      "Exclusivity",
+      16
+    ],
+    [
+      "Termination For Convenience",
+      14
+    ],
+    [
+      "Minimum Commitment",
+      14
+    ],
+    [
+      "Change Of Control",
+      7
+    ],
+    [
+      "Non-Compete",
+      6
+    ]
+  ],
+  "seconds_per_contract_mean": 0.65,
+  "seconds_per_contract_max": 3.97
+}

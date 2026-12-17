@@ -1,0 +1,29 @@
+approach,category,oof_ap,oof_f1_at_best_t,best_t,precision,recall,positives,contract_recall,contract_positives
+tfidf_original,Most Favored Nation,0.1642,0.2642,0.2,0.3182,0.2258,31,0.32,25
+tfidf_original,Price Restrictions,0.1777,0.2449,0.2,0.2308,0.2609,23,0.1429,14
+tfidf_original,Third Party Beneficiary,0.2704,0.3939,0.375,0.4483,0.3514,37,0.2759,29
+tfidf_original,Unlimited/All-You-Can-Eat-License,0.1598,0.2222,0.325,0.3333,0.1667,24,0.125,16
+specialist_lr,Most Favored Nation,0.2009,0.2759,0.09,0.2963,0.2581,31,0.36,25
+specialist_lr,Price Restrictions,0.2069,0.2824,0.05,0.1935,0.5217,23,0.5,14
+specialist_lr,Third Party Beneficiary,0.3037,0.4301,0.175,0.3571,0.5405,37,0.5172,29
+specialist_lr,Unlimited/All-You-Can-Eat-License,0.1803,0.2222,0.525,1.0,0.125,24,0.125,16
+span_retrieval,Most Favored Nation,0.0074,0.0163,0.2,0.0086,0.1613,31,0.56,25
+span_retrieval,Price Restrictions,0.0139,0.0471,0.3,0.0323,0.087,23,0.1429,14
+span_retrieval,Third Party Beneficiary,0.1642,0.2628,0.4,0.18,0.4865,37,0.4828,29
+span_retrieval,Unlimited/All-You-Can-Eat-License,0.1845,0.2857,0.525,1.0,0.1667,24,0.125,16
+rules,Most Favored Nation,0.0915,0.2963,0.95,0.3478,0.2581,31,0.32,25
+rules,Price Restrictions,0.0394,0.1875,0.95,0.1463,0.2609,23,0.3571,14
+rules,Third Party Beneficiary,0.4485,0.6667,0.95,0.6136,0.7297,37,0.7241,29
+rules,Unlimited/All-You-Can-Eat-License,0.2811,0.5238,0.95,0.6111,0.4583,24,0.5,16
+rules_or_specialist,Most Favored Nation,0.1924,0.3544,0.09,0.2917,0.4516,31,0.56,25
+rules_or_specialist,Price Restrictions,0.1172,0.2466,0.175,0.18,0.3913,23,0.3571,14
+rules_or_specialist,Third Party Beneficiary,0.5093,0.6667,0.95,0.6136,0.7297,37,0.7241,29
+rules_or_specialist,Unlimited/All-You-Can-Eat-License,0.3129,0.5238,0.95,0.6111,0.4583,24,0.5,16
+rules_or_retrieval,Most Favored Nation,0.0984,0.2963,0.95,0.3478,0.2581,31,0.32,25
+rules_or_retrieval,Price Restrictions,0.0509,0.1875,0.95,0.1463,0.2609,23,0.3571,14
+rules_or_retrieval,Third Party Beneficiary,0.4727,0.6667,0.95,0.6136,0.7297,37,0.7241,29
+rules_or_retrieval,Unlimited/All-You-Can-Eat-License,0.3152,0.5581,0.55,0.6316,0.5,24,0.5,16
+mean_spec_retr,Most Favored Nation,0.0556,0.1356,0.175,0.1429,0.129,31,0.16,25
+mean_spec_retr,Price Restrictions,0.0892,0.1579,0.175,0.1132,0.2609,23,0.2143,14
+mean_spec_retr,Third Party Beneficiary,0.2689,0.359,0.35,0.3415,0.3784,37,0.3448,29
+mean_spec_retr,Unlimited/All-You-Can-Eat-License,0.1716,0.2581,0.375,0.5714,0.1667,24,0.125,16

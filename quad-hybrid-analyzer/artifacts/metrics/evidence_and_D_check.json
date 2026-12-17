@@ -1,0 +1,40 @@
+{
+  "evidence": {
+    "true_positive_passages": 586,
+    "top_sentence_hits_gold_span": 0.853,
+    "random_sentence_baseline": 0.14,
+    "worst_categories": [
+      [
+        0.52,
+        "Document Name",
+        42
+      ],
+      [
+        0.55,
+        "Post-Termination Services",
+        11
+      ],
+      [
+        0.64,
+        "Revenue/Profit Sharing",
+        22
+      ],
+      [
+        0.67,
+        "Notice Period To Terminate Renewal",
+        9
+      ],
+      [
+        0.67,
+        "Warranty Duration",
+        9
+      ],
+      [
+        0.7,
+        "Minimum Commitment",
+        10
+      ]
+    ]
+  },
+  "model_D_tfidf30_vs_masked41_max_abs_prob_diff": 2.9773616239126e-08
+}

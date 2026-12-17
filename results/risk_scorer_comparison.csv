@@ -1,0 +1,7 @@
+,text_aware_rules,team_RISK_CONFIG
+spearman_rho,0.5027517324039567,0.36958719212922986
+bucket_agreement,0.34375,0.53125
+weighted_kappa,0.20441988950276246,0.2350597609561753
+high_risk_recall,0.06666666666666667,0.26666666666666666
+rho_95ci,"(np.float64(0.214), np.float64(0.71))","(np.float64(0.056), np.float64(0.64))"
+level_counts,"{'Low': 13, 'Medium': 16, 'High': 3}","{'Low': 27, 'Medium': 0, 'High': 5}"

@@ -1,0 +1,71 @@
+scorer,change,items_changed_level,spearman_rho,bucket_agreement,weighted_kappa,high_risk_recall
+text_aware_rules,high threshold = 50,16,0.503,0.562,0.257,0.667
+text_aware_rules,high threshold = 55,10,0.503,0.531,0.333,0.533
+text_aware_rules,high threshold = 60,0,0.503,0.344,0.204,0.067
+text_aware_rules,high threshold = 65,0,0.503,0.344,0.204,0.067
+text_aware_rules,high threshold = 70,0,0.503,0.344,0.204,0.067
+text_aware_rules,high threshold = 75,1,0.503,0.375,0.211,0.067
+text_aware_rules,high threshold = 80,1,0.503,0.375,0.211,0.067
+text_aware_rules,uncapped_liability x0.8,0,0.503,0.344,0.204,0.067
+text_aware_rules,uncapped_liability x1.2,0,0.503,0.344,0.204,0.067
+text_aware_rules,cap_without_amount x0.8,0,0.529,0.344,0.204,0.067
+text_aware_rules,cap_without_amount x1.2,3,0.462,0.344,0.185,0.133
+text_aware_rules,cap_with_amount x0.8,0,0.503,0.344,0.204,0.067
+text_aware_rules,cap_with_amount x1.2,0,0.503,0.344,0.204,0.067
+text_aware_rules,one_way_termination x0.8,1,0.503,0.375,0.211,0.067
+text_aware_rules,one_way_termination x1.2,0,0.503,0.344,0.204,0.067
+text_aware_rules,mutual_termination x0.8,0,0.47,0.344,0.204,0.067
+text_aware_rules,mutual_termination x1.2,0,0.513,0.344,0.204,0.067
+text_aware_rules,renewal_no_notice_window x0.8,0,0.503,0.344,0.204,0.067
+text_aware_rules,renewal_no_notice_window x1.2,0,0.503,0.344,0.204,0.067
+text_aware_rules,renewal_with_notice x0.8,0,0.486,0.344,0.204,0.067
+text_aware_rules,renewal_with_notice x1.2,0,0.489,0.344,0.204,0.067
+text_aware_rules,ip_assignment x0.8,0,0.521,0.344,0.204,0.067
+text_aware_rules,ip_assignment x1.2,0,0.336,0.344,0.204,0.067
+text_aware_rules,change_of_control x0.8,0,0.482,0.344,0.204,0.067
+text_aware_rules,change_of_control x1.2,0,0.504,0.344,0.204,0.067
+text_aware_rules,non_compete x0.8,0,0.415,0.344,0.204,0.067
+text_aware_rules,non_compete x1.2,3,0.513,0.438,0.311,0.267
+text_aware_rules,most_favored_nation x0.8,0,0.503,0.344,0.204,0.067
+text_aware_rules,most_favored_nation x1.2,0,0.503,0.344,0.204,0.067
+text_aware_rules,audit_rights x0.8,0,0.503,0.344,0.204,0.067
+text_aware_rules,audit_rights x1.2,0,0.503,0.344,0.204,0.067
+text_aware_rules,governing_law x0.8,0,0.503,0.344,0.204,0.067
+text_aware_rules,governing_law x1.2,0,0.503,0.344,0.204,0.067
+text_aware_rules,missing_priority_clause x0.8,0,0.387,0.344,0.204,0.067
+text_aware_rules,missing_priority_clause x1.2,4,0.518,0.438,0.262,0.267
+team_RISK_CONFIG,high threshold = 55,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,high threshold = 60,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,high threshold = 65,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,high threshold = 70,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,high threshold = 75,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,high threshold = 80,3,0.37,0.438,0.152,0.067
+team_RISK_CONFIG,high threshold = 85,3,0.37,0.438,0.152,0.067
+team_RISK_CONFIG,weights[Uncapped Liability] x0.8,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Uncapped Liability] x1.2,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Non-Compete] x0.8,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Non-Compete] x1.2,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Exclusivity] x0.8,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Exclusivity] x1.2,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Anti-Assignment] x0.8,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Anti-Assignment] x1.2,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Termination For Convenience] x0.8,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Termination For Convenience] x1.2,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Ip Ownership Assignment] x0.8,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Ip Ownership Assignment] x1.2,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Minimum Commitment] x0.8,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Minimum Commitment] x1.2,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Liquidated Damages] x0.8,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,weights[Liquidated Damages] x1.2,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,overrides[Uncapped Liability] x0.8,2,0.385,0.531,0.213,0.2
+team_RISK_CONFIG,overrides[Uncapped Liability] x1.2,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,overrides[Non-Compete] x0.8,3,0.37,0.438,0.152,0.067
+team_RISK_CONFIG,overrides[Non-Compete] x1.2,0,0.385,0.531,0.235,0.267
+team_RISK_CONFIG,required_clauses[Governing Law] x0.8,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,required_clauses[Governing Law] x1.2,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,required_clauses[Cap On Liability] x0.8,0,0.344,0.531,0.235,0.267
+team_RISK_CONFIG,required_clauses[Cap On Liability] x1.2,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,required_clauses[Termination For Convenience] x0.8,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,required_clauses[Termination For Convenience] x1.2,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,required_clauses[Audit Rights] x0.8,0,0.37,0.531,0.235,0.267
+team_RISK_CONFIG,required_clauses[Audit Rights] x1.2,0,0.37,0.531,0.235,0.267

@@ -1,0 +1,42 @@
+,hist_tfidf,repro_tfidf,hist_dr,val_support,diff
+Affiliate License-Licensee,0.478,0.489,0.405,18,0.011
+Affiliate License-Licensor,0.111,0.105,0.14,3,-0.006
+Agreement Date,0.623,0.623,0.729,55,0.0
+Anti-Assignment,0.667,0.667,0.556,67,0.0
+Audit Rights,0.723,0.727,0.652,71,0.004
+Cap On Liability,0.62,0.611,0.591,57,-0.009
+Change Of Control,0.409,0.409,0.179,29,0.0
+Competitive Restriction Exception,0.273,0.273,0.261,10,0.0
+Covenant Not To Sue,0.578,0.578,0.286,17,0.0
+Document Name,0.577,0.577,0.708,57,0.0
+Effective Date,0.518,0.514,0.551,47,-0.004
+Exclusivity,0.422,0.422,0.339,45,0.0
+Expiration Date,0.6,0.6,0.667,57,0.0
+Governing Law,0.79,0.79,0.542,51,0.0
+Insurance,0.875,0.875,0.8,31,0.0
+Ip Ownership Assignment,0.583,0.583,0.303,28,0.0
+Irrevocable Or Perpetual License,0.667,0.667,0.571,23,0.0
+Joint Ip Ownership,0.261,0.273,0.0,6,0.012
+License Grant,0.754,0.742,0.702,80,-0.012
+Liquidated Damages,0.308,0.308,0.182,4,0.0
+Minimum Commitment,0.466,0.442,0.25,39,-0.024
+Most Favored Nation,0.0,0.0,0.0,6,0.0
+No-Solicit Of Customers,0.222,0.222,0.25,8,0.0
+No-Solicit Of Employees,0.857,0.857,0.571,7,0.0
+Non-Compete,0.474,0.5,0.346,14,0.026
+Non-Disparagement,0.286,0.286,0.0,8,0.0
+Non-Transferable License,0.489,0.5,0.476,30,0.011
+Notice Period To Terminate Renewal,0.564,0.564,0.373,11,0.0
+Parties,0.724,0.724,0.788,85,0.0
+Post-Termination Services,0.4,0.403,0.286,41,0.003
+Price Restrictions,0.0,0.0,0.0,3,0.0
+Renewal Term,0.621,0.621,0.43,20,0.0
+Revenue/Profit Sharing,0.484,0.479,0.444,31,-0.005
+Rofr/Rofo/Rofn,0.647,0.647,0.263,19,0.0
+Source Code Escrow,0.6,0.6,0.0,7,0.0
+Termination For Convenience,0.491,0.491,0.348,27,0.0
+Third Party Beneficiary,0.0,0.0,0.0,4,0.0
+Uncapped Liability,0.571,0.583,0.466,18,0.012
+Unlimited/All-You-Can-Eat-License,0.0,0.0,0.0,2,0.0
+Volume Restriction,0.563,0.647,0.273,18,0.084
+Warranty Duration,0.486,0.486,0.452,19,0.0

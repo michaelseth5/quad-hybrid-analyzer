@@ -1,0 +1,424 @@
+{
+  "Affiliate License-Licensee": {
+    "model_used": "tfidf",
+    "val_support": 18,
+    "val_f1": 0.489,
+    "val_precision": 0.407,
+    "val_recall": 0.611,
+    "contract_recall": 0.6,
+    "contract_support": 10,
+    "tier": "limited"
+  },
+  "Affiliate License-Licensor": {
+    "model_used": "tfidf",
+    "val_support": 3,
+    "val_f1": 0.182,
+    "val_precision": 0.125,
+    "val_recall": 0.333,
+    "contract_recall": 0.5,
+    "contract_support": 2,
+    "tier": "experimental"
+  },
+  "Agreement Date": {
+    "model_used": "tfidf",
+    "val_support": 55,
+    "val_f1": 0.702,
+    "val_precision": 0.678,
+    "val_recall": 0.727,
+    "contract_recall": 0.898,
+    "contract_support": 49,
+    "tier": "reliable"
+  },
+  "Anti-Assignment": {
+    "model_used": "tfidf",
+    "val_support": 67,
+    "val_f1": 0.764,
+    "val_precision": 0.839,
+    "val_recall": 0.701,
+    "contract_recall": 0.911,
+    "contract_support": 45,
+    "tier": "reliable"
+  },
+  "Audit Rights": {
+    "model_used": "tfidf",
+    "val_support": 71,
+    "val_f1": 0.752,
+    "val_precision": 0.806,
+    "val_recall": 0.704,
+    "contract_recall": 0.935,
+    "contract_support": 31,
+    "tier": "reliable"
+  },
+  "Cap On Liability": {
+    "model_used": "tfidf",
+    "val_support": 57,
+    "val_f1": 0.731,
+    "val_precision": 0.809,
+    "val_recall": 0.667,
+    "contract_recall": 0.867,
+    "contract_support": 30,
+    "tier": "reliable"
+  },
+  "Change Of Control": {
+    "model_used": "tfidf",
+    "val_support": 29,
+    "val_f1": 0.526,
+    "val_precision": 0.536,
+    "val_recall": 0.517,
+    "contract_recall": 0.7,
+    "contract_support": 20,
+    "tier": "reliable"
+  },
+  "Competitive Restriction Exception": {
+    "model_used": "tfidf",
+    "val_support": 10,
+    "val_f1": 0.276,
+    "val_precision": 0.211,
+    "val_recall": 0.4,
+    "contract_recall": 0.571,
+    "contract_support": 7,
+    "tier": "experimental"
+  },
+  "Covenant Not To Sue": {
+    "model_used": "tfidf",
+    "val_support": 17,
+    "val_f1": 0.71,
+    "val_precision": 0.786,
+    "val_recall": 0.647,
+    "contract_recall": 0.846,
+    "contract_support": 13,
+    "tier": "reliable"
+  },
+  "Document Name": {
+    "model_used": "tfidf",
+    "val_support": 57,
+    "val_f1": 0.715,
+    "val_precision": 0.667,
+    "val_recall": 0.772,
+    "contract_recall": 0.902,
+    "contract_support": 51,
+    "tier": "reliable"
+  },
+  "Effective Date": {
+    "model_used": "tfidf",
+    "val_support": 47,
+    "val_f1": 0.593,
+    "val_precision": 0.614,
+    "val_recall": 0.574,
+    "contract_recall": 0.81,
+    "contract_support": 42,
+    "tier": "reliable"
+  },
+  "Exclusivity": {
+    "model_used": "tfidf",
+    "val_support": 45,
+    "val_f1": 0.495,
+    "val_precision": 0.462,
+    "val_recall": 0.533,
+    "contract_recall": 0.75,
+    "contract_support": 24,
+    "tier": "limited"
+  },
+  "Expiration Date": {
+    "model_used": "tfidf",
+    "val_support": 57,
+    "val_f1": 0.683,
+    "val_precision": 0.651,
+    "val_recall": 0.719,
+    "contract_recall": 0.93,
+    "contract_support": 43,
+    "tier": "reliable"
+  },
+  "Governing Law": {
+    "model_used": "tfidf",
+    "val_support": 51,
+    "val_f1": 0.865,
+    "val_precision": 0.8,
+    "val_recall": 0.941,
+    "contract_recall": 0.958,
+    "contract_support": 48,
+    "tier": "reliable"
+  },
+  "Insurance": {
+    "model_used": "tfidf",
+    "val_support": 31,
+    "val_f1": 0.903,
+    "val_precision": 0.903,
+    "val_recall": 0.903,
+    "contract_recall": 0.9,
+    "contract_support": 20,
+    "tier": "reliable"
+  },
+  "Ip Ownership Assignment": {
+    "model_used": "tfidf",
+    "val_support": 28,
+    "val_f1": 0.69,
+    "val_precision": 0.667,
+    "val_recall": 0.714,
+    "contract_recall": 0.938,
+    "contract_support": 16,
+    "tier": "reliable"
+  },
+  "Irrevocable Or Perpetual License": {
+    "model_used": "tfidf",
+    "val_support": 23,
+    "val_f1": 0.72,
+    "val_precision": 0.667,
+    "val_recall": 0.783,
+    "contract_recall": 1.0,
+    "contract_support": 10,
+    "tier": "reliable"
+  },
+  "Joint Ip Ownership": {
+    "model_used": "tfidf",
+    "val_support": 6,
+    "val_f1": 0.308,
+    "val_precision": 0.286,
+    "val_recall": 0.333,
+    "contract_recall": 0.333,
+    "contract_support": 3,
+    "tier": "limited"
+  },
+  "License Grant": {
+    "model_used": "tfidf",
+    "val_support": 80,
+    "val_f1": 0.817,
+    "val_precision": 0.798,
+    "val_recall": 0.838,
+    "contract_recall": 1.0,
+    "contract_support": 31,
+    "tier": "reliable"
+  },
+  "Liquidated Damages": {
+    "model_used": "tfidf",
+    "val_support": 4,
+    "val_f1": 0.571,
+    "val_precision": 0.667,
+    "val_recall": 0.5,
+    "contract_recall": 0.333,
+    "contract_support": 3,
+    "tier": "limited"
+  },
+  "Minimum Commitment": {
+    "model_used": "tfidf",
+    "val_support": 39,
+    "val_f1": 0.506,
+    "val_precision": 0.5,
+    "val_recall": 0.513,
+    "contract_recall": 0.75,
+    "contract_support": 20,
+    "tier": "reliable"
+  },
+  "Most Favored Nation": {
+    "model_used": "rare",
+    "val_support": 6,
+    "val_f1": 0.5,
+    "val_precision": 0.5,
+    "val_recall": 0.5,
+    "contract_recall": 0.56,
+    "contract_support": 4,
+    "cv_f1": 0.354,
+    "cv_contract_recall": 0.56,
+    "basis": "grouped 5-fold CV, train+validation",
+    "tier": "experimental"
+  },
+  "No-Solicit Of Customers": {
+    "model_used": "tfidf",
+    "val_support": 8,
+    "val_f1": 0.333,
+    "val_precision": 0.3,
+    "val_recall": 0.375,
+    "contract_recall": 0.75,
+    "contract_support": 4,
+    "tier": "limited"
+  },
+  "No-Solicit Of Employees": {
+    "model_used": "tfidf",
+    "val_support": 7,
+    "val_f1": 0.857,
+    "val_precision": 0.857,
+    "val_recall": 0.857,
+    "contract_recall": 0.857,
+    "contract_support": 7,
+    "tier": "limited"
+  },
+  "Non-Compete": {
+    "model_used": "tfidf",
+    "val_support": 14,
+    "val_f1": 0.615,
+    "val_precision": 0.667,
+    "val_recall": 0.571,
+    "contract_recall": 0.7,
+    "contract_support": 10,
+    "tier": "reliable"
+  },
+  "Non-Disparagement": {
+    "model_used": "tfidf",
+    "val_support": 8,
+    "val_f1": 0.364,
+    "val_precision": 0.667,
+    "val_recall": 0.25,
+    "contract_recall": 0.2,
+    "contract_support": 5,
+    "tier": "limited"
+  },
+  "Non-Transferable License": {
+    "model_used": "tfidf",
+    "val_support": 30,
+    "val_f1": 0.542,
+    "val_precision": 0.552,
+    "val_recall": 0.533,
+    "contract_recall": 0.706,
+    "contract_support": 17,
+    "tier": "reliable"
+  },
+  "Notice Period To Terminate Renewal": {
+    "model_used": "tfidf",
+    "val_support": 11,
+    "val_f1": 0.714,
+    "val_precision": 0.588,
+    "val_recall": 0.909,
+    "contract_recall": 0.909,
+    "contract_support": 11,
+    "tier": "reliable"
+  },
+  "Parties": {
+    "model_used": "tfidf",
+    "val_support": 85,
+    "val_f1": 0.76,
+    "val_precision": 0.723,
+    "val_recall": 0.8,
+    "contract_recall": 0.941,
+    "contract_support": 51,
+    "tier": "reliable"
+  },
+  "Post-Termination Services": {
+    "model_used": "tfidf",
+    "val_support": 41,
+    "val_f1": 0.403,
+    "val_precision": 0.286,
+    "val_recall": 0.683,
+    "contract_recall": 0.958,
+    "contract_support": 24,
+    "tier": "limited"
+  },
+  "Price Restrictions": {
+    "model_used": "rare",
+    "val_support": 3,
+    "val_f1": 0.0,
+    "val_precision": 0.0,
+    "val_recall": 0.0,
+    "contract_recall": 0.357,
+    "contract_support": 1,
+    "cv_f1": 0.247,
+    "cv_contract_recall": 0.357,
+    "basis": "grouped 5-fold CV, train+validation",
+    "tier": "experimental"
+  },
+  "Renewal Term": {
+    "model_used": "tfidf",
+    "val_support": 20,
+    "val_f1": 0.811,
+    "val_precision": 0.882,
+    "val_recall": 0.75,
+    "contract_recall": 0.824,
+    "contract_support": 17,
+    "tier": "reliable"
+  },
+  "Revenue/Profit Sharing": {
+    "model_used": "tfidf",
+    "val_support": 31,
+    "val_f1": 0.571,
+    "val_precision": 0.478,
+    "val_recall": 0.71,
+    "contract_recall": 0.889,
+    "contract_support": 18,
+    "tier": "reliable"
+  },
+  "Rofr/Rofo/Rofn": {
+    "model_used": "tfidf",
+    "val_support": 19,
+    "val_f1": 0.733,
+    "val_precision": 1.0,
+    "val_recall": 0.579,
+    "contract_recall": 0.714,
+    "contract_support": 7,
+    "tier": "reliable"
+  },
+  "Source Code Escrow": {
+    "model_used": "tfidf",
+    "val_support": 7,
+    "val_f1": 0.727,
+    "val_precision": 1.0,
+    "val_recall": 0.571,
+    "contract_recall": 1.0,
+    "contract_support": 3,
+    "tier": "limited"
+  },
+  "Termination For Convenience": {
+    "model_used": "tfidf",
+    "val_support": 27,
+    "val_f1": 0.58,
+    "val_precision": 0.476,
+    "val_recall": 0.741,
+    "contract_recall": 0.857,
+    "contract_support": 21,
+    "tier": "reliable"
+  },
+  "Third Party Beneficiary": {
+    "model_used": "rare",
+    "val_support": 4,
+    "val_f1": 0.6,
+    "val_precision": 0.5,
+    "val_recall": 0.75,
+    "contract_recall": 0.724,
+    "contract_support": 4,
+    "cv_f1": 0.667,
+    "cv_contract_recall": 0.724,
+    "basis": "grouped 5-fold CV, train+validation",
+    "tier": "experimental"
+  },
+  "Uncapped Liability": {
+    "model_used": "tfidf",
+    "val_support": 18,
+    "val_f1": 0.596,
+    "val_precision": 0.483,
+    "val_recall": 0.778,
+    "contract_recall": 1.0,
+    "contract_support": 13,
+    "tier": "reliable"
+  },
+  "Unlimited/All-You-Can-Eat-License": {
+    "model_used": "rare",
+    "val_support": 2,
+    "val_f1": 0.0,
+    "val_precision": 0.0,
+    "val_recall": 0.0,
+    "contract_recall": 0.5,
+    "contract_support": 2,
+    "cv_f1": 0.524,
+    "cv_contract_recall": 0.5,
+    "basis": "grouped 5-fold CV, train+validation",
+    "tier": "experimental"
+  },
+  "Volume Restriction": {
+    "model_used": "tfidf",
+    "val_support": 18,
+    "val_f1": 0.649,
+    "val_precision": 0.632,
+    "val_recall": 0.667,
+    "contract_recall": 0.714,
+    "contract_support": 7,
+    "tier": "reliable"
+  },
+  "Warranty Duration": {
+    "model_used": "tfidf",
+    "val_support": 19,
+    "val_f1": 0.6,
+    "val_precision": 0.484,
+    "val_recall": 0.789,
+    "contract_recall": 0.917,
+    "contract_support": 12,
+    "tier": "reliable"
+  }
+}

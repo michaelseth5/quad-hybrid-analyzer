@@ -1,0 +1,166 @@
+{
+  "Affiliate License-Licensee": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Affiliate License-Licensor": {
+    "model": "distilroberta",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Agreement Date": {
+    "model": "distilroberta",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Anti-Assignment": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Audit Rights": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Cap On Liability": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Change Of Control": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Competitive Restriction Exception": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Covenant Not To Sue": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Document Name": {
+    "model": "distilroberta",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Effective Date": {
+    "model": "distilroberta",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Exclusivity": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Expiration Date": {
+    "model": "distilroberta",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Governing Law": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Insurance": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Ip Ownership Assignment": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Irrevocable Or Perpetual License": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Joint Ip Ownership": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "License Grant": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Liquidated Damages": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Minimum Commitment": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Most Favored Nation": {
+    "model": "rare",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "No-Solicit Of Customers": {
+    "model": "distilroberta",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "No-Solicit Of Employees": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Non-Compete": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Non-Disparagement": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Non-Transferable License": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Notice Period To Terminate Renewal": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Parties": {
+    "model": "distilroberta",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Post-Termination Services": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Price Restrictions": {
+    "model": "rare",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Renewal Term": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Revenue/Profit Sharing": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Rofr/Rofo/Rofn": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Source Code Escrow": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Termination For Convenience": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Third Party Beneficiary": {
+    "model": "rare",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Uncapped Liability": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Unlimited/All-You-Can-Eat-License": {
+    "model": "rare",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Volume Restriction": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  },
+  "Warranty Duration": {
+    "model": "tfidf",
+    "reason": "historical validation winner (30/7/4)"
+  }
+}

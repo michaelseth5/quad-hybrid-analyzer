@@ -1,0 +1,72 @@
+{
+  "skipped_models": [
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "ci_test": {
+    "A0": {
+      "macro_f1": [
+        0.5044,
+        0.4527,
+        0.568225
+      ],
+      "micro_f1": [
+        0.5971,
+        0.5571375,
+        0.6369724999999999
+      ]
+    },
+    "A": {
+      "macro_f1": [
+        0.5179,
+        0.4741,
+        0.580535
+      ],
+      "micro_f1": [
+        0.6398,
+        0.5970650000000001,
+        0.6789625
+      ]
+    },
+    "E*": {
+      "macro_f1": [
+        0.5513,
+        0.5084474999999999,
+        0.6035925
+      ],
+      "micro_f1": [
+        0.6407,
+        0.598865,
+        0.6792625
+      ]
+    }
+  },
+  "paired_delta_test_macro_f1": {
+    "E* - A": [
+      0.033399999999999985,
+      -0.006157499999999988,
+      0.06070999999999999,
+      0.902
+    ],
+    "A - A0": [
+      0.013500000000000068,
+      -0.010805000000000032,
+      0.04276249999999997,
+      0.868
+    ]
+  },
+  "efficiency": {
+    "tfidf_ms_per_contract": 19.5,
+    "passages_in_sample_contract": 52,
+    "tfidf_model_mb": 9.7,
+    "rare_detector_mb": 10.0,
+    "peak_rss_mb": 271.5,
+    "transformer": "not trained here; run on Colab",
+    "rare_ms_per_contract": 117.2
+  },
+  "test_support_zero": [
+    "Source Code Escrow"
+  ]
+}

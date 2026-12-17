@@ -1,0 +1,5 @@
+,support,tp,fp,fn,precision,recall,f1,avg_precision
+Most Favored Nation,4,3,2,1,0.6,0.75,0.6667,0.8
+Price Restrictions,1,1,5,0,0.1667,1.0,0.2857,0.1667
+Third Party Beneficiary,4,3,2,1,0.6,0.75,0.6667,0.4578
+Unlimited/All-You-Can-Eat-License,1,1,1,0,0.5,1.0,0.6667,0.5

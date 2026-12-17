@@ -1,0 +1,6 @@
+{
+  "fit_seconds": 11.5,
+  "model_bytes": 9739858,
+  "validation_ms_per_passage": 0.353,
+  "test_ms_per_passage": 0.413
+}

@@ -1,0 +1,7 @@
+model,split,macro_f1,macro_f1_all41,micro_f1,weighted_f1,categories_evaluated,zero_f1_categories,false_positives,false_negatives,mean_avg_precision,contract_macro_f1,contract_recall_macro,contract_recall_micro
+A,validation,0.5696,0.5696,0.6588,0.6668,41,3,484,359,0.566,0.7048,0.7285,0.8571
+A,test,0.5179,0.5053,0.6398,0.6396,40,4,347,314,0.5969,0.7021,0.6852,0.8029
+E*,validation,0.5843,0.5843,0.6576,0.6689,41,2,497,355,0.5664,0.7257,0.7529,0.8624
+E*,test,0.5513,0.5378,0.6407,0.6424,40,2,355,309,0.5975,0.7301,0.7436,0.8076
+A0,validation,0.485,0.485,0.5814,0.5903,41,4,984,289,0.566,0.6647,0.7434,0.9034
+A0,test,0.5044,0.4921,0.5971,0.6004,40,3,692,223,0.5969,0.6866,0.7518,0.8824

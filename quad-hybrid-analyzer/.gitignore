@@ -1,0 +1,7 @@
+data/*.json
+data/*.zip
+artifacts/passages.pkl
+artifacts/probs/
+artifacts/distilroberta_*/
+__pycache__/
+.pytest_cache/
