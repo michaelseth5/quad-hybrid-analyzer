@@ -8,23 +8,27 @@ logistic regression, DistilRoBERTa, or an experimental rare-clause detector. Eve
 status, evidence text and a reliability tier, and the results feed an explainable risk score.
 **It supports human review. It is not legal advice.**
 
-> **Status (stage 1).** Data pipeline, TF-IDF, thresholds, routing, rare-clause experiment,
-> evidence, risk v2, API and tests are built and evaluated on CPU. DistilRoBERTa training code is
-> written and smoke-tested but **not yet trained**; run the Colab notebook to get Models B-E.
-> Results: [`docs/TECHNICAL_REPORT.md`](docs/TECHNICAL_REPORT.md). Audit of the original repo:
+> **Status (stage 1, complete).** All models A-E trained and scored on held-out contracts
+> (DistilRoBERTa on a Colab T4). Results: [`docs/TECHNICAL_REPORT.md`](docs/TECHNICAL_REPORT.md). Audit of the original repo:
 > [`docs/AUDIT.md`](docs/AUDIT.md).
 
 ## Headline results (held-out test split, 51 contracts)
 
 | Model | Test macro-F1 [95% CI] | Test micro-F1 |
 |---|---|---|
-| TF-IDF, flat 0.5 (original protocol) | 0.504 [0.453, 0.568] | 0.597 |
-| TF-IDF, validation-tuned thresholds | 0.518 [0.474, 0.581] | 0.640 |
-| TF-IDF + rare detector (no transformer yet) | 0.551 [0.508, 0.604] | 0.641 |
+| A0 TF-IDF, flat 0.5 (original protocol) | 0.504 [0.453, 0.570] | 0.597 |
+| A TF-IDF, validation-tuned thresholds | 0.518 [0.478, 0.582] | 0.640 |
+| B DistilRoBERTa, 41 labels | 0.487 [0.450, 0.541] | 0.643 |
+| C Hybrid 30/7 (TF-IDF + DistilRoBERTa) | 0.524 [0.482, 0.584] | 0.649 |
+| D TF-IDF + 7-head DistilRoBERTa | 0.524 [0.484, 0.582] | 0.665 |
+| E Hybrid 30/7 + rare detector | 0.556 [0.511, 0.604] | 0.650 |
+| **E\* TF-IDF + rare detector, CPU only** | 0.550 [0.507, 0.596] | 0.640 |
 
-The macro-F1 gains are **not significant** at 95% (contract bootstrap). The micro-F1 / precision gain
-from threshold tuning is. Models with DistilRoBERTa are pending a GPU run. See the report for the
-contract-recall trade-off, the rare-category CV results, and why the risk levels need calibration.
+No model beats tuned TF-IDF at 95% (contract bootstrap); the micro-F1 / precision gain from
+threshold tuning is the robust result. DistilRoBERTa alone is weaker than TF-IDF, and most of the
+hybrid's gain comes from the rare detector: the transformer adds about 0.006 macro-F1 for a GPU and
+~12x latency. **Recommended default: E\* (CPU only).** See the report for the contract-recall
+trade-off, the rare-category CV results, and why the risk levels need calibration.
 
 ## Quick start
 
